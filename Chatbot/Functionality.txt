@@ -1,0 +1,9 @@
+CHATBOT SUMMARY
+The financial chatbot is a lightweight, rule-based web application developed using Python, pandas, and the Flask framework. It is designed to provide financial insights for selected companies using data manually extracted from SEC Form 10-K filings. The chatbot maintains conversational context by remembering the selected company throughout a session, allowing users to ask multiple financial questions without repeatedly specifying the company name.
+
+The chatbot responds to predefined financial queries using keyword-based alias mapping. Supported queries include metrics such as total revenue, revenue growth, net income, net income growth, operating cash flow, assets, liabilities, and assets-to-liabilities ratio. Users can also request year-specific data by including a fiscal year in their query (e.g., “revenue in 2023”), and the chatbot will retrieve the corresponding value from the dataset. If no year is mentioned, the chatbot returns the latest available financial data.
+
+The chatbot uses Flask sessions to retain the selected company across multiple interactions and dynamically retrieves values from the dataset using pandas. This approach demonstrates how structured financial data can be transformed into a conversational analytical tool without requiring advanced natural language processing or machine learning models.
+
+LIMITATIONS
+The chatbot relies on predefined keywords and does not understand complex or ambiguous natural language queries. It supports only the companies and financial metrics available in the dataset and cannot perform open-ended reasoning, comparisons across multiple companies in a single query, or real-time data updates. Despite these limitations, the chatbot effectively demonstrates the core concepts of conversational analytics and data-driven chatbot design.

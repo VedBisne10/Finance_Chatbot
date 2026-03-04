@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Financial Chatbot</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 40px;
+        }
+        input {
+            width: 65%;
+            padding: 10px;
+        }
+        button {
+            padding: 10px;
+        }
+        .chatbox {
+            margin-top: 20px;
+            padding: 15px;
+            background: #f4f4f4;
+            border-radius: 5px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>🤖 Company Friendly Financial Chatbot</h2>
+<p>Type a company name first (eg. I would like to see the financial data for Apple), then ask about revenue, growth, net income, cash flow, etc.</p>
+
+<form method="POST">
+    <input type="text" name="user_input" placeholder="Ask something..." required>
+    <button type="submit">Send</button>
+</form>
+
+<div class="chatbox">
+    <strong>Chatbot:</strong> {{ response }}
+    <p style="font-size: 12px">Write 'exit', if no more information is needed or you want to search financial data for another company</p>
+</div>
+
+</body>
+</html>
